@@ -1,2 +1,15 @@
-# vcmi-fork-releases
-Builds of a VCMI 1.7.5 fork: archive of the game and description of the newest build for update from launcher
+# VCMI 1.7.5 fork — сборки
+
+Готовые сборки форка [VCMI](https://github.com/vcmi/vcmi) 1.7.5 для Windows. Лаунчер форка берёт отсюда обновления.
+
+## Установка
+
+1. Нужен установленный обычный VCMI с данными Heroes III (папка `Documents\My Games\vcmi` с `Data`, `Maps`, `Mp3`).
+2. Скачайте `vcmi-fork-<версия>.zip` из [последнего релиза](../../releases/latest), распакуйте в любую папку и запускайте `VCMI_launcher.exe`.
+3. Дальше лаунчер сам находит новые сборки и предлагает их установить.
+
+Для сетевой игры форк нужен всем игрокам. Что изменено — в описаниях релизов и в `README-fork.txt` внутри архива.
+
+## Лицензия
+
+VCMI распространяется под GPL-2.0-or-later. Исходный код изменений форка — по запросу.
